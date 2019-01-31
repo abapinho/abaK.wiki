@@ -1,0 +1,12 @@
+A `format` is the way a group of constants is encoded. In other words, it defines what kind of data is expected to be provided by `content`. 
+
+Format classes implement interface `ZIF_ABAK_FORMAT`.
+
+# Built-in format types
+abaK supports the following format types out-of-the-box:
+* [DB table](https://github.com/abapinho/abaK/wiki/Format:-DB-table)
+* [XML](https://github.com/abapinho/abaK/wiki/Format:-XML)
+* [CSV](https://github.com/abapinho/abaK/wiki/Format:-CSV)
+
+# Custom format types
+abaK can be easily extended with new custom-made format types to suit specific needs. Learn how to do it in page [[ Format: Custom ]].
