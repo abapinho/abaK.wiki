@@ -6,6 +6,7 @@ Format classes implement interface `ZIF_ABAK_FORMAT`.
 abaK supports the following format types out-of-the-box:
 * [DB table](https://github.com/abapinho/abaK/wiki/Format:-DB-table)
 * [XML](https://github.com/abapinho/abaK/wiki/Format:-XML)
+* [JSON](https://github.com/abapinho/abaK/wiki/Format:-JSON)
 * [CSV](https://github.com/abapinho/abaK/wiki/Format:-CSV)
 
 # Custom format types
