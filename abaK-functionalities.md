@@ -48,7 +48,7 @@ ENDTRY.
 ### An even simpler one-line approach
 ```abap
 DATA: bukrs TYPE bukrs.
-bukrs = ZCL_ABAK_FACTORY=>GET_ZABAK_INSTANCE( 'GLOBAL' )->get_value_if_exists( 'BUKRS' ).
+bukrs = zcl_abak_factory=>get_zabak_instance( 'GLOBAL' )->get_value_if_exists( 'BUKRS' ).
 ```
 
 ## Get a single value if it exists
