@@ -36,7 +36,7 @@ DATA: o_abak TYPE REF TO zif_abak_source,
       bukrs TYPE bukrs.
 
 TRY.
-    o_abak = ZCL_ABAK_FACTORY=>GET_INSTANCE( 'GLOBAL' ).
+    o_abak = ZCL_ABAK_FACTORY=>GET_ZABAK_INSTANCE( 'GLOBAL' ).
 
     bukrs = o_abak->get_value( I_SCOPE     = 'COMMON'
                                I_FIELDNAME = 'BUKRS'
@@ -53,7 +53,7 @@ DATA: o_abak TYPE REF TO zif_abak_source,
       bukrs TYPE bukrs.
 
 TRY.
-    o_abak = ZCL_ABAK_FACTORY=>GET_INSTANCE( 'GLOBAL' ).
+    o_abak = ZCL_ABAK_FACTORY=>GET_ZABAK_INSTANCE( 'GLOBAL' ).
 
   CATCH zcx_abak.
 *   Handle exception
@@ -72,7 +72,7 @@ DATA: o_abak TYPE REF TO zif_abak_source,
       bukrs TYPE bukrs.
 
 TRY.
-    o_abak = ZCL_ABAK_FACTORY=>GET_INSTANCE( 'GLOBAL' ).
+    o_abak = ZCL_ABAK_FACTORY=>GET_ZABAK_INSTANCE( 'GLOBAL' ).
 
     IF o_abak->check_value( I_SCOPE     = 'COMMON'
                             I_FIELDNAME = 'WERKS'
@@ -92,7 +92,7 @@ DATA: o_abak TYPE REF TO zif_abak_source,
       bukrs TYPE bukrs.
 
 TRY.
-    o_abak = ZCL_ABAK_FACTORY=>GET_INSTANCE( 'GLOBAL' ).
+    o_abak = ZCL_ABAK_FACTORY=>GET_ZABAK_INSTANCE( 'GLOBAL' ).
 
   CATCH zcx_abak.
 *   Handle exception
@@ -114,7 +114,7 @@ DATA: o_abak  TYPE REF TO zif_abak_source,
       r_waers TYPE RANGE OF waers.
 
 TRY.
-    o_abak = ZCL_ABAK_FACTORY=>GET_INSTANCE( 'GLOBAL' ).
+    o_abak = ZCL_ABAK_FACTORY=>GET_ZABAK_INSTANCE( 'GLOBAL' ).
 
     r_waers = o_abak->get_range( I_SCOPE     = 'COMMON'
                                  I_FIELDNAME = 'WAERS' ).
@@ -135,7 +135,7 @@ DATA: o_abak  TYPE REF TO zif_abak_source,
       r_waers TYPE RANGE OF waers.
 
 TRY.
-    o_abak = ZCL_ABAK_FACTORY=>GET_INSTANCE( 'GLOBAL' ).
+    o_abak = ZCL_ABAK_FACTORY=>GET_ZABAK_INSTANCE( 'GLOBAL' ).
 
   CATCH zcx_abak.
 *   Handle exception
