@@ -1,4 +1,10 @@
-The DB table format expects the `content` to provide the name of an SAP database table. This table is expected to conform to a specific well-defined format. New custom tables should be created using 2 include structures:
+This format reads constants data from an SAP database table. 
+
+# Content data
+The DB table format expects the `content` to provide the name of the table.
+
+# Table structure
+This table is expected to conform to a specific well-defined format. New custom tables should be created using 2 include structures:
 
 - ZABAK_KEY (with the primary key flag set)
 - ZABAK_FIELDS
