@@ -1,6 +1,9 @@
-The XML format expects the `content` to provide XML data.
+The XML format reads constants from an XML string.
 
-# XML schema
+# Content data
+The content data should be a valid XML string.
+
+## XML schema
 This XML must adhere to a strict schema which is provided as an XSD Schema and is available [here](https://github.com/abapinho/abaK/blob/master/schema/abak.xsd). This schema is (still?) not enforced by `abaK` but the XML data should respected it in order for things to work.
 
 # Examples
