@@ -10,6 +10,7 @@ With `abaK` you can finally stop developing a new `ZCONSTANTS` table every time 
 3. Learning from the [[ Examples ]]
 4. [[ ZABAK configuration ]] (optional)
 5. [[ Instantiating abaK ]]
+6. Declaring use access of [[ Package Interface ZABAK_API ]]
 
 # Advanced
 - What is a [[ Format ]]?
