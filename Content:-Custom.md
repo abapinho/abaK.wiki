@@ -1,9 +1,10 @@
 Although `abaK` already has several built-in contents, sometimes you may need to fetch your constants data from a different place. In order to accomplish that, you can implement new custom `CONTENT` classes.
 
 # Steps to implement a custom content class
-1. Create a new class inheriting from `ZCL_ABAK_CONTENT_CUSTOM`:
-   - Implement the `CONSTRUCTOR` with the specific parameters and logic it may require;
-   - Implement protected method `LOAD()`. It should produce the data and return it in `R_CONTENT` as a `STRING`.
+1. Create a new class inheriting from `ZCL_ABAK_CONTENT` and implement the following methods:
+   - `CONSTRUCTOR` with the specific parameters and logic it may require (if needed);
+   - Protected method `LOAD()` which should produce the data and return it in `R_CONTENT` as a `STRING`;
+   - `GET_TYPE()`.
 2. Use `ZCL_ABAK_FACTORY=>GET_CUSTOM_INSTANCE()` to get an `abaK` instance with your new custom content.
 
 # Use it
@@ -21,8 +22,4 @@ o_format = zcl_abak_format_factory=>get_instance( zif_abak_consts=>format_type-x
 
 o_abak = zcl_abak_factory=>get_custom_instance( io_format  = o_format
                                                 io_content = o_xyz_content ).
-
-IF i_bukrs IN o_abak->get_range( i_fieldname = 'BUKRS' ).
-  WRITE 'Success'.
-ENDIF.
 ```
