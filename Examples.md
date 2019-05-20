@@ -52,9 +52,7 @@ Use transaction `SM30`:
 The first two lines define a text which should be used by program ZMOON_REPORT1 depending on the provided context. The third line defines the company that should be used by program ZMOON_REPORT2.
 
 ## 3. Use it
-Unlike the previous example, it was decided to not register this constants table centrally in `ZABAK` so we will use the generic factory method `GET_INSTANCE()`. Check [[ Instantiating abaK ]] to learn more about this.
-
-Method `GET_INSTANCE` has an extra parameter `I_SOURCE_TYPE` which is `INLINE` by default so we skip it since we're providing the table name inline. Check page [[ Source]] to learn more about sourcetypes.
+Unlike the previous example, it was decided to not register this constants table centrally in `ZABAK` so we will use the generic factory method `GET_STANDARD_INSTANCE()`. Check [[ Instantiating abaK ]] to learn more about this.
 
 ### 3.1. Get `SGTXT` in program `ZMOON_REPORT1`
 The text depends on parameter `I_PLANET`:
