@@ -1,4 +1,4 @@
-A `format` is the way a group of constants is encoded. In other words, it defines what kind of data is expected to be provided by `content`. 
+A `format` is the way a group of constants is encoded. In other words, it defines what kind of data is expected to be provided by a `source`. 
 
 Format classes implement interface `ZIF_ABAK_FORMAT`.
 
