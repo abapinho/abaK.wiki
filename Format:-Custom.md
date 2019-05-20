@@ -12,15 +12,15 @@ Get a reference to a `ZIF_ABAK` instance using the factory's method specific for
 ```
 DATA: o_abak TYPE zif_abak,
       o_format_custom TYPE REF TO zcl_my_custom_abak_format,
-      o_content TYPE REF TO zcl_abak_content_inline.
+      o_source TYPE REF TO zcl_abak_source_inline.
 
-CREATE OBJECT o_content
+CREATE OBJECT o_source
   EXPORTING
     i_content = '[data goes here]'.
 
 CREATE OBJECT o_format_custom.
 o_abak = zcl_abak_factory=>get_custom_instance( io_format  = o_format_custom
-                                                io_content = o_content  ).
+                                                io_source = o_source  ).
 ```
 
 # Why not contribute with your own generic formats?
