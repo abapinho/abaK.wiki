@@ -1,7 +1,7 @@
-This content reads constants data from an SAP database table. 
+This source type reads constants data from an SAP database table. 
 
-# Content data
-The Database `content` expects to receive the table name as parameter.
+# Table name
+The Database `source` expects to receive the table name as parameter.
 
 # Format
 When using the database `content` you have to couple it with the `[internal format](https://github.com/abapinho/abaK/wiki/Format:-Internal)`.
@@ -14,7 +14,7 @@ This table is expected to conform to a specific well-defined format. New custom 
 
 Custom tables can have any desired name.
 
-Please see table ZABAK_UNITTESTS for an example. Or, even simpler, copy it into your owns.
+Please see report `ZABAK_DEMO` for an example.
 
 In order to be able to edit its content through transaction SM30, the delivery class and maintenance view options and screens can be set according to the table's specific needs. You may want some constants to be maintained directly in PRD (with the proper authorization group set) while others to be maintained in DEV and sent to PRD through a transport request. You may even want to include it in a project's SE34 table cluster.
 
