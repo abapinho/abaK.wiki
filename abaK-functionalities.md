@@ -36,11 +36,11 @@ DATA: o_abak TYPE REF TO zif_abak_source,
       bukrs TYPE bukrs.
 
 TRY.
-    o_abak = ZCL_ABAK_FACTORY=>GET_ZABAK_INSTANCE( 'GLOBAL' ).
+    o_abak = zcl_abak_factory=>get_zabak_instance( 'GLOBAL' ).
 
-    bukrs = o_abak->get_value( I_SCOPE     = 'COMMON'
-                               I_FIELDNAME = 'BUKRS'
-                               I_CONTEXT   = 'FROM' ).
+    bukrs = o_abak->get_value( i_scope     = 'COMMON'
+                               i_fieldname = 'BUKRS'
+                               i_context   = 'FROM' ).
   CATCH zcx_abak.
 *   Handle exception
 ENDTRY.  
@@ -58,16 +58,16 @@ DATA: o_abak TYPE REF TO zif_abak_source,
       bukrs TYPE bukrs.
 
 TRY.
-    o_abak = ZCL_ABAK_FACTORY=>GET_ZABAK_INSTANCE( 'GLOBAL' ).
+    o_abak = zcl_abak_factory=>get_zabak_instance( 'GLOBAL' ).
 
   CATCH zcx_abak.
 *   Handle exception
 ENDTRY.  
 
 * We can call this method without TRY CATCH
-bukrs = o_abak->get_value_if_exists( I_SCOPE     = 'COMMON'
-                                     I_FIELDNAME = 'BUKRS'
-                                     I_CONTEXT   = 'TO' ).
+bukrs = o_abak->get_value_if_exists( i_scope     = 'COMMON'
+                                     i_fieldname = 'BUKRS'
+                                     i_context   = 'TO' ).
 ```
 
 ## Check a single value
@@ -77,11 +77,11 @@ DATA: o_abak TYPE REF TO zif_abak_source,
       bukrs TYPE bukrs.
 
 TRY.
-    o_abak = ZCL_ABAK_FACTORY=>GET_ZABAK_INSTANCE( 'GLOBAL' ).
+    o_abak = zcl_abak_factory=>get_zabak_instance( 'GLOBAL' ).
 
-    IF o_abak->check_value( I_SCOPE     = 'COMMON'
-                            I_FIELDNAME = 'WERKS'
-                            I_VALUE     = '1234' ) = abap_true.
+    IF o_abak->check_value( i_scope     = 'COMMON'
+                            i_fieldname = 'WERKS'
+                            i_value     = '1234' ) = abap_true.
       WRITE 'ok!'.
     ENDIF.
 
@@ -97,16 +97,16 @@ DATA: o_abak TYPE REF TO zif_abak_source,
       bukrs TYPE bukrs.
 
 TRY.
-    o_abak = ZCL_ABAK_FACTORY=>GET_ZABAK_INSTANCE( 'GLOBAL' ).
+    o_abak = zcl_abak_factory=>get_zabak_instance( 'GLOBAL' ).
 
   CATCH zcx_abak.
 *   Handle exception
 ENDTRY.  
 
 * We can call this method without TRY CATCH
-IF o_abak->check_value_if_exists( I_SCOPE     = 'COMMON'
-                                  I_FIELDNAME = 'WERKS'
-                                  I_VALUE     = '1234' ) = abap_true.
+IF o_abak->check_value_if_exists( i_scope     = 'COMMON'
+                                  i_fieldname = 'WERKS'
+                                  i_value     = '1234' ) = abap_true.
   WRITE 'ok!'.
 ENDIF.
 ```
@@ -119,10 +119,10 @@ DATA: o_abak  TYPE REF TO zif_abak_source,
       r_waers TYPE RANGE OF waers.
 
 TRY.
-    o_abak = ZCL_ABAK_FACTORY=>GET_ZABAK_INSTANCE( 'GLOBAL' ).
+    o_abak = zcl_abak_factory=>get_zabak_instance( 'GLOBAL' ).
 
-    r_waers = o_abak->get_range( I_SCOPE     = 'COMMON'
-                                 I_FIELDNAME = 'WAERS' ).
+    r_waers = o_abak->get_range( i_scope     = 'COMMON'
+                                 i_fieldname = 'WAERS' ).
 
     SELECT * FROM zsomething WHERE waers IN r_waers.
 *     Do something
@@ -140,14 +140,14 @@ DATA: o_abak  TYPE REF TO zif_abak_source,
       r_waers TYPE RANGE OF waers.
 
 TRY.
-    o_abak = ZCL_ABAK_FACTORY=>GET_ZABAK_INSTANCE( 'GLOBAL' ).
+    o_abak = zcl_abak_factory=>get_zabak_instance( 'GLOBAL' ).
 
   CATCH zcx_abak.
 *   Handle exception
 ENDTRY.  
 
-r_waers = o_abak->get_range_if_exists( I_SCOPE     = 'COMMON'
-                                       I_FIELDNAME = 'WAERS' ).
+r_waers = o_abak->get_range_if_exists( i_scope     = 'COMMON'
+                                       i_fieldname = 'WAERS' ).
 
 SELECT * FROM zsomething WHERE waers IN r_waers.
 * Do something
