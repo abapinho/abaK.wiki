@@ -1,7 +1,7 @@
-The `CSV` format expects the `content` to provide CSV data.
+The `CSV` format expects the `source` to provide CSV data.
 
-# Content data
-The content data is expected to return the actual data in CSV format with the following columns:
+# Source data
+The source data is expected to return the actual data in CSV format with the following columns:
 
 * SCOPE
 * FIELDNAME
