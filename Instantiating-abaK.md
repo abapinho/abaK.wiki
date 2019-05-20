@@ -25,14 +25,14 @@ This approach can be used only if using built-in format and content types. It do
 
 Example and example that gets its data from table `ZABAK_DEFAULT`:
 ```
-o_abak = zcl_abak_factory=>get_instance(
+o_abak = zcl_abak_factory=>get_standard_instance(
            i_format_type = 'DB'
            i_source_type = 'INLINE'    " Optional: 'INLINE' by default
            i_content     = 'ZABAK_DEFAULT' ).
 ```
 Here's another example fetching XML data from an URL:
 ```
-o_abak = zcl_abak_factory=>get_instance(
+o_abak = zcl_abak_factory=>get_standard_instance(
            i_format_type = 'XML'
            i_source_type = 'URL'
            i_content     = 'https://somewhere.com/constants.xml' ).
