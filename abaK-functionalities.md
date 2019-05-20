@@ -14,7 +14,7 @@ The `ZIF_ABAK` interface has the following methods:
 
 Their names are self explanatory except for `INVALIDATE()` which forces the data source to clear its cache and reload the data.
 
-Methods `_IF_EXISTS()`don't throw a NOT_FOUND exception, allowing for much simpler code in the cases where the definition of the constant is optional. For example, by using method `GET_RANGE_IF_EXISTS()`, when you use that range in a SELECT or from an internal table, the results will only be restricted by this range in case a constant is defined. Otherwise it will have no effect.
+Methods `_IF_EXISTS()`don't throw a exception if no constants are defined, allowing for much simpler code in the cases where the definition of the constant is optional. For example, by using method `GET_RANGE_IF_EXISTS()`, when you use that range in a SELECT or from an internal table, the results will only be restricted by this range in case a constant is defined. Otherwise it will have no effect.
 
 ## Sample data
 Let's assume there is a register in table `ZBAK` with id GLOBAL pointing to a custom table with the following content.
