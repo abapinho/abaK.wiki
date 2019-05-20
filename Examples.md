@@ -38,7 +38,7 @@ Note that we opted to leave `SCOPE` blank which is the default value so we don't
 This is a big project so we want to have a dedicated constants table to store all its constants. It will be shared by all the developed objects (reports, interfaces, enhancements, forms, etc.) related to this project.
 
 ## 1. Create the custom constants table
-Create a table called `ZMOON_CONSTS` (please follow your system's naming conventions) according to the instructions in [[ Format: SAP table ]]. This will be an Application table so that it can be maintained directly in PRD without requiring any Transport Request (because the project team decided so).
+Create a table called `ZMOON_CONSTS` (please follow your system's naming conventions) according to the instructions in [[ Source: Database ]]. This will be an Application table so that it can be maintained directly in PRD without requiring any Transport Request (because the project team decided so).
 
 ## 2. Fill table `ZMOON_CONSTS` with the desired constants
 Use transaction `SM30`:
