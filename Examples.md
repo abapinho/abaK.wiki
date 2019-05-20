@@ -2,7 +2,7 @@
 In this scenario we define a group of system-wide constants which will be used in several different places. So we'll call the scope GLOBAL and will use a database to store the actual values.
 
 ## 1. Create the custom constants table
-Create a table called `ZCONSTS_GLOBAL` (please follow your system's naming conventions) according to the instructions in [[ Format: SAP table ]]. The table is defined as Customizing so that it requires a Transport Request and can only be edited (using `SM30`) in the DEV environment.
+Create a table called `ZCONSTS_GLOBAL` (please follow your system's naming conventions) according to the instructions in [[ Source: Database ]]. The table is defined as Customizing so that it requires a Transport Request and can only be edited (using `SM30`) in the DEV environment.
 
 ## 2. Register the new table in `ZABAK`
 Use transaction `SM30` (see [[ ZABAK Configuration ]] for more details):
