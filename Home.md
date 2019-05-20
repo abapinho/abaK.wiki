@@ -14,7 +14,7 @@ With `abaK` you can finally stop developing a new `ZCONSTANTS` table every time 
 
 # Advanced
 - What is a [[ Format ]]?
-- What is a [[ Content ]]?
+- What is a [[ Source ]]?
 - Explore the [[ UML Class diagram ]]
-- Extend `abaK` with [[ Format: Custom ]] and [[ Content: Custom ]]
+- Extend `abaK` with [[ Format: Custom ]] and [[ Source: Custom ]]
 - Proper use of exceptions in custom code: [[ The ZCX_ABAK exception ]]
