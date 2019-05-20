@@ -3,7 +3,7 @@ In order to get an abaK instance we need two things:
 * A source
 
 ## Format
-A `format` is an interpreter which expects the content to provide its data in a specific format. A `format` class is responsible for converting the data provided by `content` into abaK's internal format. Learn more about formats in [[ Format ]].
+A `format` is an interpreter which expects the content to provide its data in a specific format. A `format` class is responsible for converting the data provided by `source` into abaK's internal format. Learn more about formats in [[ Format ]].
 
 ## Source
 A source represents the actual constants data. It doesn't care how that data is formatted; It is solely concerned about where to get that data from. Learn more about sources in [[ Source ]].
