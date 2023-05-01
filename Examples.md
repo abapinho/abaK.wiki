@@ -23,7 +23,7 @@ Use transaction `SM30`:
 Get a reference to a `ZIF_ABAK` instance using the factory's method specific for ZABAK customized constants `GET_ABAK_INSTANCE()`. Check [[ Instantiating abaK ]] to learn more about this:
 ```
 DATA: o_abak TYPE zif_abak.
-o_abak = zcl_abak_factory=>get_abak_instance( 'GLOBAL' ).
+o_abak = zcl_abak_factory=>get_zabak_instance( 'GLOBAL' ).
 ```
 Use the instance to get the desired constant. In this particular case, since we defined two values for field `BUKRS` with context `NAFTA`, we can use it as a range:
 ```
