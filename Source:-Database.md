@@ -4,13 +4,13 @@ This source type reads constants data from an SAP database table.
 The Database `source` expects to receive the table name as parameter.
 
 # Format
-When using the database `content` you have to couple it with the `[internal format](https://github.com/abapinho/abaK/wiki/Format:-Internal)`.
+When using the database `content` you have to couple it with the [internal format](https://github.com/abapinho/abaK/wiki/Format:-Internal).
 
 # Table structure
 This table is expected to conform to a specific well-defined format. New custom tables should be created using 2 include structures:
 
-- ZABAK_KEY (with the primary key flag set)
-- ZABAK_FIELDS
+- `ZABAK_DB_KEY` (with the primary key flag set)
+- `ZABAK_DB_FIELDS`
 
 Custom tables can have any desired name.
 
@@ -19,6 +19,7 @@ Please see report `ZABAK_DEMO` for an example.
 In order to be able to edit its content through transaction SM30, the delivery class and maintenance view options and screens can be set according to the table's specific needs. You may want some constants to be maintained directly in PRD (with the proper authorization group set) while others to be maintained in DEV and sent to PRD through a transport request. You may even want to include it in a project's SE34 table cluster.
 
 ## Fields
+
 | Field       |Key| Description                            |
 |-------------|---|----------------------------------------|
 |**MANDT**    | X | Client (automatically filled by SAP)   |
@@ -32,6 +33,7 @@ In order to be able to edit its content through transaction SM30, the delivery c
 | UE_HIGH     |   | High                                   |
 
 ## Examples
+
 |MANDT|SCOPE|FIELDNAME|CONTEXT|IDX|UE_SIGN|UE_OPTION|UE_LOW|UE_HIGH|
 |-----|-----|---------|-------|---|-------|---------|------|-------|
 | 100 | ZPROJA_PROG1 | BUKRS | FROM   | 0 | I | EQ | 1000 | |
@@ -42,6 +44,7 @@ In order to be able to edit its content through transaction SM30, the delivery c
 | 100 | ZPROJA_PROG3 | WRBTR | LEVEL2 | 1 | I | GE | 1000 | |
 
 The sample data above defines the constants for Project A. It defines 3 case scenarios comprising 5 different constants:
+
 1. BUKRS: Program ZPROJA_PROG1 needs to send something FROM company 1000 TO company 2000;
 2. WAERS: Program ZPROJA_PROG2 needs a range of currencies with only EUR and USD;
 3. WRBTR: Program ZPROJA_PROG3 needs to distinguish between two levels: LEVEL1 for values between 0 and 999 and LEVEL2 for values greater or equal to 1000.
